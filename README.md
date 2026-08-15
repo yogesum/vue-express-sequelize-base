@@ -1,3 +1,5 @@
+
+
 ## Vue Express Sequelize base
 
 ### Prerequisite
@@ -34,6 +36,7 @@ npm run dev:inspect
 ```
 
 - Open http://127.0.0.1:3000 in browser
+- Default login credentials: email `yogesum@gmail.com`, password `SuperAdmin`
 - Available application **[components](server/components/README.md)**
 
 ### Migrations
